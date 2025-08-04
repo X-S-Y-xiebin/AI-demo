@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunklvyou_demo_vue2"]=self["webpackChunklvyou_demo_vue2"]||[]).push([[141],{1141:function(n,e,u){u.r(e),u.d(e,{default:function(){return i}});var t=function(){var n=this,e=n._self._c;return e("div",{attrs:{id:"liao"}},[e("van-nav-bar",{attrs:{"left-arrow":""},on:{"click-left":function(e){return n.$router.back()}}}),n._v(" 开发中，敬请期待~ ")],1)},r=[],l={name:"LiaoIndex"},a=l,o=u(1656),c=(0,o.A)(a,t,r,!1,null,null,null),i=c.exports}}]);
+//# sourceMappingURL=141.69239f65.js.map

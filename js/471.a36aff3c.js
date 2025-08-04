@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunklvyou_demo_vue2"]=self["webpackChunklvyou_demo_vue2"]||[]).push([[471],{9471:function(e,n,u){u.r(n),u.d(n,{default:function(){return f}});var t=function(){var e=this,n=e._self._c;return n("div",{attrs:{id:"demo"}},[n("van-nav-bar",{attrs:{"left-arrow":""},on:{"click-left":function(n){return e.$router.back()}}}),n("h1",[e._v("学习巩固")])],1)},r=[],l={name:"DemoIndex"},o=l,a=u(1656),c=(0,a.A)(o,t,r,!1,null,null,null),f=c.exports}}]);
+//# sourceMappingURL=471.a36aff3c.js.map

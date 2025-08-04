@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunklvyou_demo_vue2"]=self["webpackChunklvyou_demo_vue2"]||[]).push([[232],{8232:function(n,e,u){u.r(e),u.d(e,{default:function(){return v}});var t=function(){var n=this,e=n._self._c;return e("div",{attrs:{id:"Ban"}},[e("van-nav-bar",{attrs:{"left-arrow":""},on:{"click-left":function(e){return n.$router.back()}}}),n._v(" v1.0.0 ")],1)},r=[],a={name:"BanIndex"},l=a,o=u(1656),c=(0,o.A)(l,t,r,!1,null,null,null),v=c.exports}}]);
+//# sourceMappingURL=232.e5d7c46d.js.map
